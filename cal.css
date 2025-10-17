@@ -1,0 +1,35 @@
+ #calculator {
+ background-color: aqua;
+ height: fit-content;
+ width: fit-content;
+ margin-top: 100px;
+ padding: 5px;
+ border-radius: 40px;
+ 
+  }
+ button{
+    font-size: 25px;
+    height: 60px;
+    width: 60px;
+    border-radius: 40px;
+    background-color:aquamarine;
+    margin: 4px;
+    border: none;
+ }
+ #display{
+    border-radius: 50px;
+    width: 320px;
+    height: 60px;
+    background-color:cornsilk;
+    border: 0px;
+    margin:8px;
+    font-size: 25px;
+    text-align: right;
+ }
+ button:hover{
+    color:bisque;
+    background-color:rgb(135, 222, 147);
+ }
+ body{
+   background-image: url('bgimage.jpg');
+ }
